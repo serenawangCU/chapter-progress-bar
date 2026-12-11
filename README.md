@@ -1,3 +1,5 @@
+关注 [Serena心心](https://serenaxinxin.com/) 的 [YouTube](https://www.youtube.com/@serena_xinxin) 和 [小红书](https://www.xiaohongshu.com/user/profile/65247d43000000002b000469)。
+
 # 视频章节进度条动画 · Chapter Progress Bar v3.0
 
 根据 `.srt` 字幕或时间戳，用 HyperFrames 生成透明章节进度条 overlay，并在 macOS 上交付轻量、剪辑软件兼容的 HEVC Alpha MOV。
