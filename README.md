@@ -15,13 +15,45 @@
 
 ## 七种风格
 
-1. Chapter（默认）：米色分段条 + 章节名。
-2. Dash：分段短线 + 章节名。
-3. Minimal：细线 + 节点圆点。
-4. Text Highlight：纯文字高亮。
-5. Customize：进度条 + 用户透明 PNG 头像。
-6. Crab：粉色进度条 + 螃蟹 SVG。
-7. [细黄线 Goldline](templates/goldline.html) 沿顶部推进，当前章节用黄字，其余章节用半透明白字。
+### 1. Chapter（默认）
+
+米色分段条 + 章节名。
+
+![Chapter](previews/chapter-preview.png)
+
+### 2. Dash
+
+分段短线 + 章节名。
+
+![Dash](previews/dash-preview.png)
+
+### 3. Minimal
+
+细线 + 节点圆点。
+
+![Minimal](previews/minimal-preview.png)
+
+### 4. Text Highlight
+
+纯文字高亮。
+
+![Text Highlight](previews/text-highlight-preview.png)
+
+### 5. Customize
+
+进度条 + 用户透明 PNG 头像。
+
+![Customize](previews/customize-preview.png)
+
+### 6. Crab
+
+粉色进度条 + 螃蟹 SVG。
+
+![Crab](previews/crab-preview.png)
+
+### 7. [细黄线 Goldline](templates/goldline.html)
+
+沿顶部推进，当前章节用黄字，其余章节用半透明白字。
 
 ![Goldline](previews/goldline.svg)
 

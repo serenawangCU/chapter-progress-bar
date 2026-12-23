@@ -15,13 +15,45 @@ Create transparent chapter progress bar overlays from `.srt` subtitles or timest
 
 ## Seven styles
 
-1. Chapter (default): beige segmented bar with chapter names.
-2. Dash: short segmented lines with chapter names.
-3. Minimal: a thin line with circular nodes.
-4. Text Highlight: highlighted chapter names without a bar.
-5. Customize: a progress bar with your transparent PNG avatar.
-6. Crab: a pink progress bar with an SVG crab.
-7. [Goldline](templates/goldline.html) uses a fine yellow line and highlights the current chapter over a transparent background.
+### 1. Chapter (default)
+
+Beige segmented bar with chapter names.
+
+![Chapter](previews/chapter-preview.png)
+
+### 2. Dash
+
+Short segmented lines with chapter names.
+
+![Dash](previews/dash-preview.png)
+
+### 3. Minimal
+
+A thin line with circular nodes.
+
+![Minimal](previews/minimal-preview.png)
+
+### 4. Text Highlight
+
+Highlighted chapter names without a bar.
+
+![Text Highlight](previews/text-highlight-preview.png)
+
+### 5. Customize
+
+A progress bar with your transparent PNG avatar.
+
+![Customize](previews/customize-preview.png)
+
+### 6. Crab
+
+A pink progress bar with an SVG crab.
+
+![Crab](previews/crab-preview.png)
+
+### 7. [Goldline](templates/goldline.html)
+
+A fine yellow line highlights the current chapter over a transparent background.
 
 ![Goldline](previews/goldline.svg)
 
