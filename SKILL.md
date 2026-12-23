@@ -2,7 +2,7 @@
 name: chapter-progress-bar
 description: >
   根据视频字幕（.srt）或时间戳，用 HyperFrames 生成章节进度条透明 overlay，
-  支持 Chapter、Dash、Minimal、Text Highlight、Customize、Crab 六种视觉风格，
+  支持 Chapter、Dash、Minimal、Text Highlight、Customize、Crab、Goldline 七种视觉风格，
   并在 macOS 上交付轻量、剪辑软件兼容的 HEVC Alpha MOV。用于章节划分、进度条设计、
   透明视频预览、渲染与交付；除非用户明确要求，否则不要使用 Remotion。
 metadata:
@@ -30,7 +30,7 @@ HEVC Alpha MOV；不要把原视频嵌入 overlay，也不要默认使用 Remoti
 
 ## 参考资料
 
-- [styles.md](./references/styles.md)：六种风格、布局和视觉参数。
+- [styles.md](./references/styles.md)：七种风格、布局和视觉参数。
 - [component.md](./references/component.md)：HyperFrames 文件结构、章节数据、渲染和 Alpha 验证命令。
 - [export_alpha_mov.sh](./scripts/export_alpha_mov.sh)：macOS 一键渲染、HEVC Alpha 转换、验证和中间文件清理。
 - [previews/](./previews/)：各风格旧预览图，只作为视觉参考。
@@ -82,6 +82,13 @@ widthPercent = (chapterEnd - chapterStart) / totalDuration * 100
 ```
 
 保留至少三位小数，确保所有宽度总和接近 100%。不要凭视觉手工均分。
+
+### Goldline 细黄线章节条（Mike 访谈款、心心访谈款）
+
+- [模板](templates/goldline.html) · [预览](previews/goldline.svg) · [时间示例](templates/goldline.json)
+- 1920×1080，顶部 5px 细线 #ffdb46，当前章 #ffdc4e，其余白字 72% 不透明度。顶部 87px 深色渐隐，无实色底板。宿主用 HFText 加载本机授权的新青年字体，缺省用苹方。
+- 从正片开始挂载 goldline，跳过 Hook。将各章起点减去正片起点，JSON 采用秒数和标题的二元数组。以正片持续秒数替换 100。
+- 运行 `python3 scripts/goldline.py templates/goldline.json 100 /path/to/compositions/goldline.html`。按本期帧率调整，检查每个章节边界。过窄时缩短标题或合并章节。
 
 ## 三、视觉与文字检查
 

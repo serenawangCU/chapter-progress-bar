@@ -13,7 +13,7 @@ Create transparent chapter progress bar overlays from `.srt` subtitles or timest
 - ProRes 4444 is used only as a temporary intermediate. Delete it after verifying the final alpha output to avoid retaining several gigabytes of temporary files.
 - The default output is a full 1920×1080 transparent canvas, so the progress bar does not need repositioning after import.
 
-## Six styles
+## Seven styles
 
 1. Chapter (default): beige segmented bar with chapter names.
 2. Dash: short segmented lines with chapter names.
@@ -21,6 +21,9 @@ Create transparent chapter progress bar overlays from `.srt` subtitles or timest
 4. Text Highlight: highlighted chapter names without a bar.
 5. Customize: a progress bar with your transparent PNG avatar.
 6. Crab: a pink progress bar with an SVG crab.
+7. [Goldline](templates/goldline.html) uses a fine yellow line and highlights the current chapter over a transparent background.
+
+![Goldline](previews/goldline.svg)
 
 Preview images are in [`previews/`](previews/). Detailed parameters are in [`references/styles.md`](references/styles.md) (Chinese).
 

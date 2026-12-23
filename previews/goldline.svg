@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 94" font-family="system-ui,sans-serif" font-size="18" font-weight="800">
+<defs><linearGradient id="shade" x2="0" y2="1"><stop stop-color="#161924"/><stop offset="1" stop-color="#525968"/></linearGradient></defs>
+<rect width="864" height="94" rx="6" fill="url(#shade)"/>
+<rect x="12" y="12" width="840" height="3" fill="#666b77"/>
+<rect x="12" y="12" width="0" height="3" fill="#ffdb46"><animate attributeName="width" values="0;0;840;840" keyTimes="0;0.05;0.90;1" dur="6s" repeatCount="indefinite"/></rect>
+<text x="96" y="52" text-anchor="middle">开场<animate attributeName="fill" calcMode="discrete" values="#ffdc4e;#c3c5cb;#c3c5cb;#c3c5cb;#c3c5cb;#c3c5cb" keyTimes="0;0.22000000000000003;0.39;0.645;0.8150000000000001;1" dur="6s" repeatCount="indefinite"/></text>
+<text x="264" y="52" text-anchor="middle">第一章<animate attributeName="fill" calcMode="discrete" values="#c3c5cb;#ffdc4e;#c3c5cb;#c3c5cb;#c3c5cb;#c3c5cb" keyTimes="0;0.22000000000000003;0.39;0.645;0.8150000000000001;1" dur="6s" repeatCount="indefinite"/></text>
+<text x="474.00000000000006" y="52" text-anchor="middle">第二章<animate attributeName="fill" calcMode="discrete" values="#c3c5cb;#c3c5cb;#ffdc4e;#c3c5cb;#c3c5cb;#c3c5cb" keyTimes="0;0.22000000000000003;0.39;0.645;0.8150000000000001;1" dur="6s" repeatCount="indefinite"/></text>
+<text x="684" y="52" text-anchor="middle">第三章<animate attributeName="fill" calcMode="discrete" values="#c3c5cb;#c3c5cb;#c3c5cb;#ffdc4e;#c3c5cb;#c3c5cb" keyTimes="0;0.22000000000000003;0.39;0.645;0.8150000000000001;1" dur="6s" repeatCount="indefinite"/></text>
+<text x="810" y="52" text-anchor="middle">结尾<animate attributeName="fill" calcMode="discrete" values="#c3c5cb;#c3c5cb;#c3c5cb;#c3c5cb;#ffdc4e;#ffdc4e" keyTimes="0;0.22000000000000003;0.39;0.645;0.8150000000000001;1" dur="6s" repeatCount="indefinite"/></text>
+</svg>

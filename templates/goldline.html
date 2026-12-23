@@ -1,0 +1,36 @@
+<template>
+<style>
+#goldline {position:absolute;inset:0;pointer-events:none;background:transparent;font:850 32px/1 HFText,"PingFang SC",sans-serif}
+#goldline .gl-band {height:87px;background:linear-gradient(#090a10a6,transparent)}
+#goldline .gl-label {position:absolute;top:10px;height:44px;line-height:44px;white-space:nowrap;text-align:center;color:#f9f9f9;opacity:.72;text-shadow:0 2px 5px #000b}
+#goldline .gl-rail {position:absolute;top:0;width:100%;height:5px;background:#ffffff55}
+#gl-fill {width:100%;height:100%;background:#ffdb46;transform-origin:left;transform:scaleX(0)}
+</style>
+<main id="goldline" data-composition-id="goldline" data-start="0" data-duration="100.0" data-width="1920" data-height="1080" data-fps="30">
+<div class="gl-band">
+<div class="gl-label" id="gl-0" style="left:0px;width:384px;font-size:32px">开场</div>
+<div class="gl-label" id="gl-1" style="left:384px;width:384px;font-size:32px">第一章</div>
+<div class="gl-label" id="gl-2" style="left:768px;width:576px;font-size:32px">第二章</div>
+<div class="gl-label" id="gl-3" style="left:1344px;width:384px;font-size:32px">第三章</div>
+<div class="gl-label" id="gl-4" style="left:1728px;width:192px;font-size:32px">结尾</div>
+</div>
+<div class="gl-rail"><div id="gl-fill"></div></div>
+</main>
+<script>
+(() => {
+const tl = gsap.timeline({paused:true});
+tl.fromTo("#gl-fill", {scaleX:0}, {scaleX:1,duration:100.0,ease:"none"}, 0);
+tl.set("#gl-0", {color:"#ffdc4e",opacity:1}, 0);
+tl.set("#gl-1", {color:"#ffdc4e",opacity:1}, 20);
+tl.set("#gl-0", {color:"#fff",opacity:.72}, 20);
+tl.set("#gl-2", {color:"#ffdc4e",opacity:1}, 40);
+tl.set("#gl-1", {color:"#fff",opacity:.72}, 40);
+tl.set("#gl-3", {color:"#ffdc4e",opacity:1}, 70);
+tl.set("#gl-2", {color:"#fff",opacity:.72}, 70);
+tl.set("#gl-4", {color:"#ffdc4e",opacity:1}, 90);
+tl.set("#gl-3", {color:"#fff",opacity:.72}, 90);
+window.__timelines = window.__timelines || {};
+window.__timelines.goldline = tl;
+})();
+</script>
+</template>

@@ -2,7 +2,7 @@
 
 所有风格均使用 HyperFrames HTML 实现。`previews/` 里的图片只作为视觉参考；不要从旧 TSX 组件启动 Remotion 项目。
 
-## 六种风格
+## 七种风格
 
 | 风格 | 视觉特征 | 默认高度 | 备注 |
 |---|---|---:|---|
@@ -12,6 +12,7 @@
 | Text Highlight | 章节名与 `|` 分隔，高亮当前进度 | 80px | 适合短标题 |
 | Customize | Chapter + 用户透明 PNG 头像 | 62px | 头像不能遮挡标题 |
 | Crab | 粉色进度条 + 螃蟹 SVG | 60px | 吉祥物沿进度移动 |
+| Goldline 细黄线 | 顶部黄线、当前章黄字、其余白字 | 5px 线，87px 渐隐 | [访谈模板](../templates/goldline.html) |
 
 ## 默认 Chapter 配色
 

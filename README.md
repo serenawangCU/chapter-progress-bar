@@ -13,7 +13,7 @@
 - 临时 ProRes 4444 只用于中间转换；最终 Alpha 验证通过后立即删除，避免长期占用数 GB 空间。
 - 默认输出完整 1920×1080 透明画布，导入时间线后无需重新定位进度条。
 
-## 六种风格
+## 七种风格
 
 1. Chapter（默认）：米色分段条 + 章节名。
 2. Dash：分段短线 + 章节名。
@@ -21,6 +21,9 @@
 4. Text Highlight：纯文字高亮。
 5. Customize：进度条 + 用户透明 PNG 头像。
 6. Crab：粉色进度条 + 螃蟹 SVG。
+7. [细黄线 Goldline](templates/goldline.html) 沿顶部推进，当前章节用黄字，其余章节用半透明白字。
+
+![Goldline](previews/goldline.svg)
 
 预览图在 [`previews/`](previews/)，详细参数见 [`references/styles.md`](references/styles.md)。
 
